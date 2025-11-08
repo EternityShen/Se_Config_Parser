@@ -1,0 +1,12 @@
+[Shen]
+{
+    Name = "ShenEterrnity"
+    QQ = 3258551611
+    Online = true
+    [Eternity]
+    {
+        Name = "EternityShen"
+        QQ = 4258662722
+        Online = false
+    }
+}
